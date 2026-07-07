@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Claude Code working directory
+.claude/
+
+# Experiment outputs
+examples/*/output*/
+examples/*/*.pickle
+examples/*/*_rlt_*
+examples/*/*_hdp_hsmm_*
+examples/*/*.out
+examples/*/*.err
+output/
+results/
+
+# Large dataset not shipped with the repository
+data/har_full.npz
